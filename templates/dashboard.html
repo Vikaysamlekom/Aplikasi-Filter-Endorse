@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- 🎵 MUSIK -->
+<audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-slowmotion.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 🔥 NAVBAR -->
+<div class="nav">
+    <a href="/">🏠 Home</a>
+    <a href="/dashboard">📊 Dashboard</a>
+    <a href="/export">📥 Export</a>
+</div>
+
+<div class="container">
+
+<h1>📊 Dashboard</h1>
+
+<a href="/dashboard" class="btn-reset">🔄 Reset</a>
+
+<table>
+<tr>
+<th>Username</th>
+<th>Caption</th>
+<th>Link</th>
+<th>Status</th>
+</tr>
+
+{% for item in data %}
+<tr>
+<td>{{ item.username }}</td>
+<td>{{ item.caption }}</td>
+
+<td>
+<a href="{{ item.link }}" target="_blank" class="open-btn">
+🔗 Open
+</a>
+</td>
+
+<td class="{{ item.hasil|lower }}">{{ item.hasil }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</div>
+
+</body>
+</html>

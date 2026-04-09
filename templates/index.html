@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validator Pro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- 🎵 MUSIK -->
+<audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-slowmotion.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 🔥 NAVBAR -->
+<div class="nav">
+    <a href="/">🏠 Home</a>
+    <a href="/dashboard">📊 Dashboard</a>
+</div>
+
+<!-- 🔥 CONTAINER -->
+<div class="container">
+
+    <h1>🚀 Validator Konten</h1>
+
+    <p class="desc">
+        • Link VIDEO → cek 1 konten <br>
+        • Link PROFILE → auto ambil beberapa video
+    </p>
+
+    <form method="POST">
+
+        <input type="text" name="link" placeholder="Masukkan link TikTok / Instagram..." required>
+
+        <input type="text" name="rules" 
+        placeholder="Contoh: #ads, #endorse, #gigittikus">
+
+        <button class="btn-main">✨ Cek Sekarang</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
